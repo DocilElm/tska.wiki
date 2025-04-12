@@ -43,6 +43,9 @@ Render2D.drawHoveringText(["&bMy hovering", "&cText"])
 ```
 The default parameters allow you to simply specify the text, either as an array or as a string itself.<br>
 The rest of the parameters are essentially the position of the tooltip by default it'll be the cursor's position since that's how lore works
+> [!IMPORTANT]
+> If this function call makes your GUI look weird lighting wise (i.e. black edges on GUIs etc) you'd need to call `DGlStateManager.disableLighting()` at the end of the function call.<br>
+> Importing DGlStateManager: `import { DGlStateManager } from "../tska/rendering/DGlStateManager"`
 
 # Drawing Title Text
 This is how we draw a title text into the player's middle screen
