@@ -55,6 +55,7 @@ The `5000` here is the time in milliseconds.
 You either
 1. Set a parameter incorrectly
 2. Is not calling the functions in the correct event
+
 All these functions will only work properly whenever they're being called inside of a 2D context
 
 # What's A 2D Context
