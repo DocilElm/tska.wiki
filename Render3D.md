@@ -45,12 +45,12 @@ Render3D.renderEntityBoxFilled(entity.getX(), entity.getY(), entity.getZ(), 0.6,
 
 # Rendering Beacon Beam
 ```js
-renderBeaconBeam(-17, 74, -4, 0, 255, 255, 255)
+Render3D.renderBeaconBeam(-17, 74, -4, 0, 255, 255, 255)
 ```
 
 # Rendering Lines
 ```js
-renderLines([[0, 1, 1], [2, 0, 2], [3, 0, 5]], 0, 255, 255, 255)
+Render3D.renderLines([[0, 1, 1], [2, 0, 2], [3, 0, 5]], 0, 255, 255, 255)
 ```
 
 # Why Does Nothing Work?
