@@ -8,7 +8,7 @@ Make sure the path to the folder is correct.
 import { Feature } from "../tska/event/Feature"
 ```
 
-## Creating A Feature
+## Creating a Feature
 Creating a feature is very simple because you only need to create a new instance with the area/subarea where your events may only register
 ```js
 const myFeature = new Feature("catacombs")
